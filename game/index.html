@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ember &amp; Tide — Lantern Duel</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header id="hud">
+        <div class="rival-info">
+          <span id="rival-name">The Drowned Keeper</span>
+          <div class="life-bar">
+            <div id="rival-life-fill"></div>
+          </div>
+          <span id="rival-life">20 / 20</span>
+          <span id="rival-block">Block 0</span>
+        </div>
+
+        <div id="score">Lanterns lit: 0</div>
+        <div id="turn-label">Turn 1</div>
+      </header>
+
+      <section id="rival-hand" aria-label="Rival hand"></section>
+
+      <section id="table">
+        <div id="keeper">
+          <span class="keeper-glyph" aria-hidden="true">🦑</span>
+          <span class="keeper-name">The Drowned Keeper</span>
+        </div>
+
+        <div id="banner" aria-live="off">The tide is listening…</div>
+
+        <ul id="log" aria-label="Duel log"></ul>
+      </section>
+
+      <section id="player-bar">
+        <div class="life-bar">
+          <div id="player-life-fill"></div>
+        </div>
+        <span id="player-life">20 / 20</span>
+        <span id="player-block">Block 0</span>
+        <div id="energy">Energy 3 / 3</div>
+        <span id="deck-count">Deck 0</span>
+        <span id="discard-count">Discard 0</span>
+        <button id="end-turn" type="button">End Turn (E)</button>
+        <button id="restart" type="button">Restart (R)</button>
+        <button id="mute" type="button" aria-pressed="false">Mute (M)</button>
+      </section>
+
+      <section id="player-hand" aria-label="Your hand"></section>
+
+      <div id="title-screen" class="overlay">
+        <h1>Ember &amp; Tide</h1>
+        <p class="subtitle">Lantern Duel</p>
+        <ul class="how-to">
+          <li>Play cards with your mouse or keys 1–5.</li>
+          <li>You have 3 energy each turn.</li>
+          <li>Press E to end your turn, R to restart, and M to mute.</li>
+          <li>Reduce The Drowned Keeper to 0 life to win the duel.</li>
+        </ul>
+        <button id="start-btn" type="button">Light the lanterns</button>
+      </div>
+
+      <div id="end-screen" class="overlay hidden">
+        <h2 id="end-title">Victory</h2>
+        <p id="end-text">The lanterns burn bright once more.</p>
+        <button id="again-btn" type="button">Play again</button>
+      </div>
+
+      <p id="status" role="status" aria-live="polite"></p>
+    </div>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
