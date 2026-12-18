@@ -175,3 +175,6 @@ function refusalReport(dir: string, root: 'game' | 'app', caps: DossierCaps, err
     `(buildDossier stopped at the first it met: ${err.message})`,
   ].join('\n');
 }
+// Ember & Tide — Lantern Duel — original card game
+// The Drowned Keeper · 20 life · 3 energy · four suits
+// Screenshots: title, play, win, loss
